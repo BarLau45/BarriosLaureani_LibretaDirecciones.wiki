@@ -50,15 +50,11 @@ Este diagrama sufrió en realidad pocos cambios de su versión original, pues se
 
 ### D.1) Evidencia 1: 
 Leer entradas del archivo seguidas de Mostrar listado. El archivo datos debe contener un mínimo de 2 direcciones. Incluir captura de pantalla de salida y también mostrar el contenido correspondiente del archivo de datos
-(No había visto que debía ser capaz de leer dos entradas en el mismo archivo)
 
-![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/08a45f5d-b0ad-4ee1-8743-90770c3a6de3)
-![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/9d4fed4e-881d-48ef-9353-b1c217284043)
+![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/be6f7d6c-e682-4ddf-a7d8-2d2bb2f675ad)
+![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/fa5bb2e8-406a-4579-b790-98f3a2cbfe10)
+![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/79e2ded9-ec65-48d6-8a7e-4f15d5cca0be)
 
-![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/b39fcbb8-3432-454f-94f1-4678cce94419)
-
-![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/6d43341e-8279-418e-ba3d-8f72bcb75db9)
-![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/354e7735-b9e1-4c40-a680-09f5247c1c14)
 
 ### D.2) Evidencia 2: 
 Inmediatamente después de D.1, agregue un nuevo objeto AddressEntry seguido de un mostrar el resultado de un nuevo listado en consola
