@@ -45,4 +45,35 @@ Este diagrama sufrió en realidad pocos cambios de su versión original, pues se
 
 # Capturas de Pantalla del sistema
 
-**En proceso**
+### Opciones principales del menú:
+![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/482b2391-a261-4b7d-8177-9fa928bd149f)
+
+### D.1) Evidencia 1: Leer entradas del archivo seguidas de Mostrar listado. El archivo datos debe contener un mínimo de 2 direcciones. Incluir captura de pantalla de salida y también mostrar el contenido correspondiente del archivo de datos
+(No había visto que debía ser capaz de leer dos entradas en el mismo archivo)
+
+![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/08a45f5d-b0ad-4ee1-8743-90770c3a6de3)
+![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/9d4fed4e-881d-48ef-9353-b1c217284043)
+
+![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/b39fcbb8-3432-454f-94f1-4678cce94419)
+
+![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/6d43341e-8279-418e-ba3d-8f72bcb75db9)
+![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/354e7735-b9e1-4c40-a680-09f5247c1c14)
+
+### D.2) Evidencia 2: Inmediatamente después de D.1, agregue un nuevo objeto AddressEntry seguido de un mostrar el resultado de un nuevo listado en consola
+
+![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/480b6631-45e8-4e01-9566-7c005e82b5aa)
+![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/929f6e5e-660a-4598-8677-b57d7db080d3)
+
+### D.3) Evidencia 3: Inmediatamente después de D.2 hacer una eliminación de una entrada seguida de un mostrar listado
+
+![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/b9e98064-b66b-45c8-9b44-422dc71fa010)
+![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/9da25aaa-ae15-4548-a55a-a97d8084756e)
+
+### D.4) Evidencia 4: Inmediatamente siguiendo D.3 hago una búsqueda usando una entrada que debería recuperar al menos una entrada. Ahora haga una búsqueda usando una entrada que no debería recuperar ninguna entrada. Coloque capturas de pantalla de cada hallazgo aquí.
+
+![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/2fd588b6-debc-4682-be22-383b2acc939e)
+![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/afb0cc55-e6bd-4a67-878f-ddced648c861)
+
+# Historial de Commits
+
+![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/dc8778ea-d9cf-4ac5-aab3-7e1f83930595)
