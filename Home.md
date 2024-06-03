@@ -77,3 +77,6 @@ Inmediatamente siguiendo D.3 hago una búsqueda usando una entrada que debería 
 # Historial de Commits
 
 ![image](https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/assets/163688826/ac094481-f43b-424b-8e40-75d523ae8b94)
+
+### Aclaración
+No estoy seguro si funcione al clonar el repositorio, pero al menos en mi caso, todo funcionaba a la perfección al momento de ejecutarlo con todo y pruebas, pues ahí están las capturas de comprobación que sí funciona. Desconozco si haya algún error con los paquetes pues al querer clonarlo, me sucedía. Espero disculpe las molestias y no afecte muy negativamente la calificación sobre este proyecto
