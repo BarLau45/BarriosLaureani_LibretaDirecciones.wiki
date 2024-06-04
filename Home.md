@@ -35,8 +35,8 @@ Este programa tiene las siguientes operaciones disponibles para el usuario:
 
 # URL del Javadoc
 
-El archivo Javadoc fue introducido en el archivo README de este repositorio, por cuestiones de practicidad.
-https://github.com/BarLau45/BarriosLaureani_LibretaDirecciones/blob/main/README.md
+El archivo Javadoc fue introducido en un nuevo repositorio y desplegado bajo el siguiente link
+https://barlau45.github.io/LibretaDireccionesJavadoc/
 
 # UML/Diseño
 
